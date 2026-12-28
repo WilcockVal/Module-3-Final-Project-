@@ -146,10 +146,6 @@ a {
   opacity: 1;
   transform: translateX(0);
 }  
-/* test 2 addition */
-.menu__button {
-  display: none;
-}
 
 /*  BUTTON */
 
@@ -1584,6 +1580,11 @@ h5 {
 }
 
 @media (max-width:1024px) {
+
+  .menu__button {
+  display: none;
+}
+
   .nav__links {
     display: none;
   }
@@ -1783,5 +1784,9 @@ h5 {
   .testimonials__description {
     width: calc(60%);
   }
+
+  .menu__button {
+  display: none;
+}
 
 }
