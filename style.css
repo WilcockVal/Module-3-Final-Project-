@@ -141,11 +141,11 @@ a {
   overflow-y: hidden;
 }
 
-.menu--open .menu {
+/* .menu--open .menu {
   visibility: visible;
   opacity: 1;
   transform: translateX(0);
-}
+} */
 
 /*  BUTTON */
 
@@ -1725,7 +1725,7 @@ h5 {
   .btn__menu {
     display: block;
   }
-  
+
   header .row {
     align-items: flex-end;
   }
