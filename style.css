@@ -141,11 +141,15 @@ a {
   overflow-y: hidden;
 }
 
-/* .menu--open .menu {
+ .menu--open .menu {
   visibility: visible;
   opacity: 1;
   transform: translateX(0);
-} */
+}  
+/* test 2 addition */
+.menu__button {
+  display: none;
+}
 
 /*  BUTTON */
 
@@ -1462,7 +1466,10 @@ h5 {
     text-align: center;
     line-height: 1.5;
   }
-  
+  /*  add for test 2  */
+  .menu__button {
+  display: flex;
+  }
   
 }
 
