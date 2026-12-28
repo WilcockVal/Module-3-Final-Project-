@@ -1721,6 +1721,11 @@ h5 {
 }
 
 @media (max-width: 1280px) {
+
+  .btn__menu {
+    display: block;
+  }
+  
   header .row {
     align-items: flex-end;
   }
